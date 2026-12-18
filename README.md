@@ -112,7 +112,14 @@ VITE_API_URL=http://localhost:3000
 npm run dev
 ```
 
-ブラウザで表示されたURL（通常は http://localhost:5173）にアクセスしてください。
+#### デプロイURL
+
+- フロントエンド（Vercel）：
+  https://techshare-sage.vercel.app/
+
+- バックエンドAPI（Render）：
+  https://techshare-api-stj3.onrender.com
+
 
 ## 6. APIエンドポイント
 
