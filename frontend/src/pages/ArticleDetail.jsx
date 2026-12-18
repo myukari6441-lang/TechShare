@@ -48,7 +48,7 @@ function ArticleDetail() {
 
     try {
       const response = await fetch(
-        `http://localhost:3000/articles/${id}`,
+        `${API_BASE_URL}/articles/${id}`,
         {
           method: "DELETE",
         }
