@@ -1,0 +1,37 @@
+{
+  "articles": [
+    {
+      "id": "2",
+      "title": "Viteで開発環境を構築する",
+      "body": "# Viteとは\n\nViteは、フロントエンド開発環境を構築するためのツールです。\n\n## メリット\n- 起動が速い\n- 開発中の変更がすぐに反映される",
+      "userId": "2",
+      "author": "佐藤花子",
+      "createdAt": "2026-12-17T10:00:00+09:00",
+      "updatedAt": "2026-12-17T10:00:00+09:00"
+    },
+    {
+      "title": "Reactの基礎",
+      "body": "# Reactの基礎\n\nReactは便利なライブラリです。\n\n## 特徴\n- コンポーネントで画面を作れる\n- 状態管理ができる\n\n**Markdownの太字**",
+      "userId": "1",
+      "author": "山田太郎",
+      "createdAt": "2026-12-17T10:55:16.835Z",
+      "updatedAt": "2026-12-18T02:49:17.884Z",
+      "id": "YW7vJmoNABg"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "山田太郎",
+      "email": "taro@example.com",
+      "password": "password123"
+    },
+    {
+      "id": "2",
+      "name": "佐藤花子",
+      "email": "hanako@example.com",
+      "password": "password123"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

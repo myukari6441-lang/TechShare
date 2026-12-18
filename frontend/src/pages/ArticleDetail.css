@@ -1,0 +1,160 @@
+
+.detail-page {
+  width: 100%;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+.detail-card {
+  padding: 32px 40px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.detail-header {
+  margin-bottom: 24px;
+}
+
+.detail-title {
+  margin: 0 0 16px;
+  font-size: 28px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  color: var(--text-light);
+  font-size: 12px;
+}
+
+.detail-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.edit-button,
+.delete-button {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.edit-button {
+  color: #fff;
+  background: var(--accent);
+}
+
+.edit-button:hover {
+  color: #fff;
+  background: var(--accent-hover);
+  text-decoration: none;
+}
+
+.delete-button {
+  color: #dc2626;
+  border-color: #fecaca;
+  background: #fff;
+}
+
+.delete-button:hover {
+  background: #fef2f2;
+}
+
+.detail-divider {
+  border-top: 1px solid var(--border);
+  margin: 24px 0;
+}
+
+/* Markdown本文 */
+.markdown-body {
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3 {
+  margin: 32px 0 16px;
+  font-weight: 700;
+}
+
+.markdown-body h1 {
+  font-size: 24px;
+}
+
+.markdown-body h2 {
+  font-size: 21px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+}
+
+.markdown-body h3 {
+  font-size: 18px;
+}
+
+.markdown-body p {
+  margin-bottom: 18px;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  padding-left: 28px;
+  margin-bottom: 20px;
+}
+
+.markdown-body li {
+  margin-bottom: 6px;
+}
+
+.markdown-body pre {
+  padding: 16px;
+  margin: 20px 0;
+  overflow-x: auto;
+  border-radius: 6px;
+  background: var(--code-bg);
+}
+
+.markdown-body pre code {
+  padding: 0;
+  background: transparent;
+}
+
+.markdown-body blockquote {
+  margin: 20px 0;
+  padding: 4px 16px;
+  border-left: 4px solid var(--accent);
+  color: var(--text-light);
+  background: var(--bg-sub);
+}
+
+.markdown-body img {
+  max-width: 100%;
+}
+
+@media (max-width: 600px) {
+  .detail-card {
+    padding: 22px 18px;
+  }
+
+  .detail-title {
+    font-size: 22px;
+  }
+
+  .detail-actions {
+    flex-wrap: wrap;
+  }
+}

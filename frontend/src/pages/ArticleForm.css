@@ -1,0 +1,149 @@
+
+.article-form-page {
+  width: 100%;
+}
+
+.article-form-page > h2 {
+  margin-bottom: 24px;
+}
+
+/* タイトル入力欄 */
+.title-field {
+  margin-bottom: 24px;
+}
+
+.title-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.title-field input {
+  display: block;
+  width: 100%;
+  font-size: 15px;
+}
+
+/* 編集エリアとプレビューエリア */
+.editor-preview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.editor-panel,
+.preview-panel {
+  min-width: 0;
+}
+
+.editor-panel h3,
+.preview-panel h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+
+/* Markdown入力欄 */
+.editor-panel textarea {
+  display: block;
+  width: 100%;
+  min-height: 450px;
+  resize: vertical;
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* プレビュー */
+.preview-content {
+  min-height: 450px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+}
+
+.preview-content h2 {
+  margin: 0 0 20px;
+  font-size: 21px;
+}
+
+.preview-content h1,
+.preview-content h3 {
+  margin: 24px 0 12px;
+}
+
+.preview-content ul,
+.preview-content ol {
+  padding-left: 24px;
+}
+
+.preview-content pre {
+  padding: 14px;
+  overflow-x: auto;
+  border-radius: 6px;
+  background: var(--code-bg);
+}
+
+.preview-content pre code {
+  padding: 0;
+  background: transparent;
+}
+
+.preview-placeholder {
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+/* エラー表示 */
+.form-error {
+  margin-top: 16px;
+  color: #dc2626;
+  font-size: 14px;
+}
+
+/* 投稿・更新ボタン */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.submit-button {
+  padding: 10px 24px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.submit-button:hover {
+  background: var(--accent-hover);
+}
+
+.submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* スマホでは縦並び */
+@media (max-width: 700px) {
+  .editor-preview {
+    grid-template-columns: 1fr;
+  }
+
+  .editor-panel textarea,
+  .preview-content {
+    min-height: 300px;
+  }
+
+  .form-actions {
+    justify-content: stretch;
+  }
+
+  .submit-button {
+    width: 100%;
+  }
+}
